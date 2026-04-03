@@ -1,0 +1,17 @@
+{
+  "skill_name": "project-role-distributor",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create equitable roles for a simple 3-page e-commerce website with a frontend, backend API, and a Stripe integration. Make sure the work is balanced between them.",
+      "expected_output": "Markdown table with explicitly equal time estimates, point totals, and task count across roles.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I have an internal dashboard project. The stakeholders want real-time graphs and user authentication via Google OAuth. Can you break this project into tasks and assign roles fairly? We only have two devs.",
+      "expected_output": "Markdown output defining two developer roles, breaking down tasks, and balancing them equally.",
+      "files": []
+    }
+  ]
+}
